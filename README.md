@@ -142,9 +142,9 @@ HDMI inputs are found on their own. Keep `key.jks`, which is made on your first 
 It's one screen of plain Java, no libraries, no Gradle. The background is drawn once, the only animation is the focus lift, and it uses about 30 MB of RAM.
 
 </details>
- ```text
+
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/")))
- ```
+
 ---
 
 <div align="center">
